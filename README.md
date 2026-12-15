@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://github.com/faxforagents/microsoft-mcp/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/faxforagents/microsoft-mcp/ci.yml?branch=main&label=ci" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1f6feb" alt="MIT licence"></a>
-  <a href="https://faxforagents.com/mcp/"><img src="https://img.shields.io/badge/MCP-17%20tools-6b4fbb" alt="17 MCP tools"></a>
+  <a href="https://faxforagents.com/mcp/"><img src="https://img.shields.io/badge/MCP-18%20tools-6b4fbb" alt="18 MCP tools"></a>
 </p>
 
 Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes.
@@ -62,7 +62,7 @@ It currently fails for both reasons.
 | File | Purpose |
 |---|---|
 | [manifest.json](manifest.json) | Microsoft v1.30 app manifest with `agentConnectors` and `remoteMcpServer`. |
-| [mcptools.json](mcptools.json) | Seventeen tool definitions in a `tools` array. |
+| [mcptools.json](mcptools.json) | Eighteen tool definitions in a `tools` array. |
 | [intro.md](intro.md) | Public server documentation and limitations. |
 | [Color.png](Color.png) | 192x192 full color icon with the brand mark inside the 120x120 safe area. |
 | [Outline.png](Outline.png) | 32x32 white outline icon on a transparent background. |
@@ -89,7 +89,7 @@ Microsoft must confirm its acceptance for this certification intake and both tar
 Do not infer acceptance from schema validation.
 
 The generator used `../mcp/src/tool-definitions.json` without rewriting any tool definitions.
-On 2026-11-18 the 17 definitions equal the `tools/list` of the hosted server at version 1.21.12. The package leaves out the output schemas.
+On 2026-12-15 the 18 definitions equal the `tools/list` of the hosted server at version 1.24.24. The package leaves out the output schemas.
 Every input schema says `additionalProperties: false`.
 `send_approved_fax`, `cancel_fax` and `request_card_payment` carry `destructiveHint` true.
 Regenerate before submission if the hosted server changes.

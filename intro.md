@@ -15,6 +15,7 @@ Read `get_guide` and `get_fax_capabilities` first.
 Prepare the document with `prepare_fax`, inspect it with `get_fax_document` and request a quote with `quote_fax`.
 Use `send_approved_fax` only within an approval or an allowed policy.
 Check `get_fax_status` for delivery status and provider evidence.
+Once the fax has ended, `get_fax_receipt` returns its receipt.
 A queued response does not confirm delivery.
 
 | Tool | Purpose |
@@ -26,6 +27,7 @@ A queued response does not confirm delivery.
 | `quote_fax` | Review a proposed fax before sending. |
 | `send_approved_fax` | Send within approved permissions. |
 | `get_fax_status` | Read status and provider evidence. |
+| `get_fax_receipt` | Read the receipt of an ended fax. |
 | `list_faxes` | List recent faxes. |
 | `get_fax_balance` | Read the account balance. |
 | `cancel_fax` | Request fax cancellation. |

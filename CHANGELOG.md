@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+`mcptools.json` holds 18 tool definitions. The hosted server added `get_fax_receipt` on 2026-12-15, the receipt of an ended fax as data, read-only with scope `fax:read`.
+The generator and the validator expect 18 tools. The intro lists the new tool.
+`mcptools.json` was regenerated at hosted version 1.24.24 from `../mcp/src/tool-definitions.json` of faxforagents/mcp 0.6.0.
+`list_faxes` gains `created_after` and `created_before`. Three descriptions say amounts come with an exact dollar string, and `get_fax_balance` says a test wallet has no top-up link.
+The definitions equal the hosted `tools/list` of 2026-12-15 at version 1.24.24, output schemas aside.
+
 `mcptools.json` holds 17 tool definitions. The hosted server added `request_card_payment` and `get_card_payment_status` on 2026-11-12.
 The generator and the validator expect 17 tools.
 
