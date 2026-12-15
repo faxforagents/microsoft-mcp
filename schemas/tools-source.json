@@ -1,6 +1,6 @@
 {
   "source": "../mcp/src/tool-definitions.json",
-  "sourceSha256": "27f8b36163c6b84bf7e25ba7da38914d1ff31fcd8eed2f5001acf413c8da4a88",
+  "sourceSha256": "e4e06bd3c84c578a7811cdabcde2e4704e96435b6d61e7c889358e42710bbfe3",
   "method": "local hosted-definition mirror",
-  "mcptoolsSha256": "2eb7efe9c7382f0312020273d3afc93950a718d9a788daf55c989f169d2e87b7"
+  "mcptoolsSha256": "bb2ea3d25b74a53098265c0d7ebdd2ce6ea991917ba8add1598427d99681032f"
 }
